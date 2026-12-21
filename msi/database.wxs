@@ -20,7 +20,8 @@
             <ComponentRef Id="pitzer.dat" />
             <ComponentRef Id="sit.dat" />
             <ComponentRef Id="stimela.dat" />
-            <ComponentRef Id="Tipping_Hurley.dat" />
+            <ComponentRef Id="THEREDA_2026_01_PHRQ_r17.dat" />
+      <ComponentRef Id="Tipping_Hurley.dat" />
             <ComponentRef Id="wateq4f.dat" />
         </ComponentGroup>
     </Fragment>
@@ -81,7 +82,11 @@
                 <Component Id="stimela.dat" Guid="*">
                   <File Id="stimela.dat" KeyPath="yes" Source="$(var.DbDir)\stimela.dat" />
                 </Component>
-                <Component Id="Tipping_Hurley.dat" Guid="*">
+                <Component Id="THEREDA_2026_01_PHRQ_r17.dat" Guid="*">
+      <File Id="THEREDA_2026_01_PHRQ_r17.dat" Name="THEREDA_2026-01_PHRQ_r17.dat" KeyPath="yes" Source="$(var.DbDir)\THEREDA_2026-01_PHRQ_r17.dat" />
+    </Component>
+
+    <Component Id="Tipping_Hurley.dat" Guid="*">
                   <File Id="Tipping_Hurley.dat" KeyPath="yes" Source="$(var.DbDir)\Tipping_Hurley.dat" />
                 </Component>
                 <Component Id="wateq4f.dat" Guid="*">
